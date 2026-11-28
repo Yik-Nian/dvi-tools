@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         DVI实用工具合集
 // @namespace    dvi.ledger.guild
-// @version      8.2.1
+// @version      8.2.2
 // @description  实用工具集：日利与经验、炼金收益、家园点数兑换、公会存取，一个面板算清；掉落气泡可开关。纯本地只读，不改游戏、不上传。
 // @license      仅供个人在《深脉放置》游戏内使用，禁止未授权转载/再分发
 // @copyright    2026 DVI实用工具合集 · 保留所有权利
@@ -13,6 +13,8 @@
 // @run-at       document-start
 // @grant        none
 // @noframes
+// @updateURL    https://raw.githubusercontent.com/Yik-Nian/dvi-tools/main/DVI%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7%E5%90%88%E9%9B%86-8.2.1%282%29.user.js
+// @downloadURL  https://raw.githubusercontent.com/Yik-Nian/dvi-tools/main/DVI%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7%E5%90%88%E9%9B%86-8.2.1%282%29.user.js
 // @license      MIT
 // ==/UserScript==
 
